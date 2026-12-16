@@ -1,0 +1,21 @@
+{
+  "A": {
+    "bookings": 608,
+    "users": 6111,
+    "conversion": 0.09949271804941907
+  },
+  "B": {
+    "bookings": 749,
+    "users": 5889,
+    "conversion": 0.1271862795041603
+  },
+  "difference_pp": 2.7693561454741236,
+  "difference_ci95_pp": [
+    1.635619189099771,
+    3.90625664090071
+  ],
+  "relative_uplift_pct": 27.834762179263773,
+  "z_statistic": 4.7887746193636325,
+  "conversion_p_value": 1.6780281264098064e-06,
+  "srm_p_value": 0.04270605275996639
+}
